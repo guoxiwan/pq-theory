@@ -1,5 +1,10 @@
 # Post-Quantum Cryptographic Theory (`pq-theory`)
 
+> **Breaks in Ethereum Foundation bounty targets go to the Foundation first. This takes precedence over every rule below.**
+> The Foundation's bug bounty covers [`ethereum/lean-xmss-specs`](https://github.com/ethereum/lean-xmss-specs), [`ethereum/eth-xmss-vrf`](https://github.com/ethereum/eth-xmss-vrf) and the EIP-8483 registration contracts in [`ethereum/sys-asm`](https://github.com/ethereum/sys-asm), at 5× until 7 January 2027 23:59 UTC. Rules: https://ethereum.org/bug-bounty/
+> - **Found a break in one of these?** Do not open a pull request, issue or comment here. Report it through the Foundation's form first: a public pull request makes it ineligible for their bounty. You can submit the formal result here afterwards.
+> - **Proofs about these targets are welcome as usual.**
+
 > **Disjoint Track Territory (On-Chain Jury Enforced — Out-of-Territory PRs Rejected `accept: false`):**
 > - **This track (`pq-theory`) owns exclusively:** theoretical summit ladders **T1** (`leanXMSS` strong unforgeability against quantum adversaries in the QROM with explicit concrete bounds), **T2** (machine-checked Keccak-f[1600] 6-round differential trail weight bounds `>= 74` and companion sponge distinguishers), and **T5** (Reed-Solomon proximity gaps and correlated agreement bounds).
 > - **Submit elsewhere (rejected `accept: false` here):** `ethereum/EthLib@pq` consensus/execution & EVM bytecode refinement -> [`MuncleUscles/pq-evm-blueprints`](https://github.com/MuncleUscles/pq-evm-blueprints); `leanVM` / `leanPCS` / `WHIR` / STARK aggregation -> [`MuncleUscles/verified-ethereum`](https://github.com/MuncleUscles/verified-ethereum); `Keccak-f[1600]` circuit `AND`-gate bounds & `GF(2)` RMFE packing -> [`MuncleUscles/keccak-proving`](https://github.com/MuncleUscles/keccak-proving); `OptimalOTS` / `SPHINCS-` / `XMSS` signature-size floors & parameter combinatorics -> [`MuncleUscles/post-quantum-signatures`](https://github.com/MuncleUscles/post-quantum-signatures); equivalence-checked EVM & circuit ratchets -> [`MuncleUscles/pq-ratchets`](https://github.com/MuncleUscles/pq-ratchets).
